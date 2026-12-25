@@ -1,0 +1,25 @@
+# raw downloads and regenerated outputs
+source/
+generated/
+*.tif
+*.tif.gz
+
+# never publish: interview material, participant or licensed survey data
+data/private/
+*.docx
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# prototype outputs
+prototype_map.png
+prototype/sensitivity.csv
+
+# os / editor
+.DS_Store
+desktop.ini
+Thumbs.db
+.vscode/

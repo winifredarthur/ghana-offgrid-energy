@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: Off-Grid and Renewable Energy Analytics for Ghana
+type: software
+authors:
+  - given-names: Winifred Nana Acquaaba
+    family-names: Arthur
+    affiliation: Ashesi University
+license: MIT

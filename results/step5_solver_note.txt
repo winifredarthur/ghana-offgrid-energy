@@ -1,0 +1,1 @@
+exact optimum at p=50: 80,234 covered; greedy 80,234 (100.00% of optimum)

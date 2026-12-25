@@ -1,0 +1,17 @@
+{
+  "crs": "EPSG:6933",
+  "res_m": 1000.0,
+  "x0": -315000.0,
+  "y0": 603000.0,
+  "nx": 430,
+  "ny": 814,
+  "lonlat_bbox": [
+    -3.255420000001322,
+    4.736720000000787,
+    1.191779999999198,
+    11.173299999994924
+  ],
+  "boundary_source": "geoBoundaries gbOpen GHA ADM0",
+  "n_cells": 238781,
+  "note": "Row 0 is the southernmost row. cell_id = G + row(4) + col(4). Do not regenerate: grid_1km_cells.csv is keyed to these numbers."
+}
